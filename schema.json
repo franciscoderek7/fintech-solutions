@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FinTech Solutions",
+  "description": "FinTech Solutions \u2014 Blockchain finance platform for enterprise. Crypto payments, DeFi tools, and digital asset management.",
+  "url": "https://franciscoderek7.github.io/fintech-solutions",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "USD",
+    "lowPrice": "99",
+    "highPrice": "2499"
+  }
+}
